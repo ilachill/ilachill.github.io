@@ -7,6 +7,9 @@ layout: default
 
 ## [](#header-2)Talks
 
+*   **Homomorphic Encryption And Bootstrapping for Real Matrices over Conjugate-Invariant Rings.**
+	*	December 2026 - At PQC-FHE 2026, affiliated event to AsiaCrypt 2026 (Hong Kong SAR, China 🇭🇰) - with Damien Ligier.
+
 *   **FHE in 2026: Possibilities, Limits, and Recent Directions.**
 	*	June 2026 - At the Workshop on Fully Homomorphic Encryption held at the Institute of Information Engineering - Chinese Academy of Sciences (Beijing, China 🇨🇳) - with Damien Ligier.
 
@@ -135,6 +138,7 @@ layout: default
 
 ## [](#header-2)Panels
 
+*   December 2026 - **FHE Panel Discussion** at PQC-FHE 2026, affiliated event to AsiaCrypt 2026 (Hong Kong SAR, China 🇭🇰).
 *   October 2025 -  **FHE panel discussion** at CNCC 2025 FHE Forum (Harbin, China 🇨🇳).
 *	June 2025 - **Panel 2: Breaking the cycle** at Decrypting Diversity Summit 2025 (Montpellier, France 🇫🇷).
 *	August 2023 - **Privacy Preserving AI** at GHTC 2023, affiliated event at Crypto 2023 (Santa Barbara, California, USA 🇺🇸).
